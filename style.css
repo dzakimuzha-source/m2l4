@@ -1,0 +1,42 @@
+html, body {
+    height: 100%;
+    margin: 0;
+}
+body {
+    font-family: Arial,  sans-serif;
+    font-size: 11px;
+    background-color: rgb(163, 42, 127);
+    color: #3a1ab8;
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+}
+h1 {
+    color: rgb(117, 66, 175);
+    font-size: 24px;
+    font-family: Georgia, serif;
+}
+@keyframes color-change { 
+    0% { color: rgb(24, 174, 159); }
+    25% { color: rgb(73, 230, 25); }
+    50% { color: rgb(207, 27, 27); } 
+    75% { color: rgb(54, 54, 4); }
+    100% { color: rgb(7, 22, 7); }
+}
+h1:hover {
+    animation: color-change 3s infinite;
+}
+img {
+    width: 200px;
+    height: auto;
+    margin: 20px 0;
+    padding: 50px 10px;
+}
+button {  
+    background-color: #007bff;
+    color: rgb(47, 21, 176);
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
